@@ -1,0 +1,27 @@
+{
+  "name": "paperbanana-dev",
+  "version": "0.1.0",
+  "description": "Paper Banana metadata and integration helper package for Paper Banana academic drawing workflows for https://paperbanana.dev.",
+  "homepage": "https://paperbanana.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/youram470-art/paperbanana-dev-npm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/youram470-art/paperbanana-dev-npm/issues"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "paperbanana.dev",
+    "paper-banana",
+    "metadata",
+    "integration",
+    "seo"
+  ]
+}
